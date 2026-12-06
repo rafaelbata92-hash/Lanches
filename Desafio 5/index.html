@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <style>
+       .container{
+        margin-top: 10%;
+       }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <nav class="navbar">
+               
+           <div class="Hamburguer" id="hamburguer" onclick="abrirMenu()">
+               <img src="IMG/wq.jpg" alt="Logo" class="logo">
+         
+           <span></span>
+           <span></span>
+           <span></span>
+   
+          </div>
+            <ul class="Hamburguer-links" id="menu">
+                <li><a href="index.html"><p>Inicio</p></a></li>
+                <li><a href="Productos.html"><p>Producto</p></a></li>
+                <li><a href="contacto.html"> <p>Contacto</p></a></li>
+               
+        
+            </ul>
+        </nav>
+        
+        </header>
+
+
+        <div class="container">
+
+            <div class="card2">
+                <h2>Meiyo Lanches</h2>
+                <p>Seja muito bem - vindo ao Meiyo Lanches, aqui temos fast food do bom e do melhor.</p>
+                <p>Produto de alta qualidade, com garantias e descontos de até 10% nas épocas festivas, não perca a chance de receber o nosso produto. </p>
+                <p>"Sua fome nossa responsabilidade"</p>
+          
+
+            </div>
+            <div class="card">
+            <img src="IMG/IMG-20261130-WA3460.jpg" alt="Perfil">
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Feito por Rafael Bata</p>
+    </footer>
+
+    <script>
+        function abrirMenu() {   
+       document.getElementById("menu").classList.toggle("active");
+       document.getElementById("hamburguer").classList.toggle("active");
+       }
+          </script>
+</body>
+</html>

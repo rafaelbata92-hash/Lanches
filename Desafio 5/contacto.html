@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  
+    <link rel="stylesheet" href="CSS/style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <style>
+        body{
+            background-image: url(pexels-jonathanborba-19247581.jpg);
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <nav class="navbar">
+                <img src="IMG/wq.jpg" alt="Logo" class="logo">
+           <div class="Hamburguer" id="hamburguer" onclick="abrirMenu()">
+              
+         
+           <span></span>
+           <span></span>
+           <span></span>
+   
+          </div>
+            <ul class="Hamburguer-links" id="menu">
+                <li><a href="index.html"><p>Inicio</p></a></li>
+                <li><a href="produtos.html"><p>Productos</p></a></li>
+                <li><a href="Contacto.html"> <p>Serviços</p></a></li>
+              
+        
+            </ul>
+        </nav>
+        
+        </header>
+
+         <h1 id="h1">Contato</h1>
+
+         <div class="box">
+            <fieldset>
+                <legend>Contacto</legend>
+                <div class="box2">
+                    <label for="Nome">Nome</label>
+                    <input type="text" id="Seu nome" placeholder="seu nome..." class="input">
+            
+                </div>
+                <div class="box2">
+                    <label for="Tel">Seu Telefone</label>
+                    <input type="tel" name="Tel" id="Tel" placeholder="Telefone..." class="input">
+                </div>
+                <div class="box2">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="Seu nome" placeholder="seu emai;..." class="input">
+                </div>
+                <div class="box2">
+                    <label for="cidade">Cidade</label>
+                    <input type="text" id="Sua cidade" placeholder="sua cidade..." class="input">
+                </div>
+                
+                <input type="submit" value="Enviar" class="Submit">
+
+            </fieldset>
+
+         </div>
+    </main>
+    <footer>
+        <p>Feito por Rafael Bata</p>
+    </footer>
+
+    <script>
+        function abrirMenu() {   
+       document.getElementById("menu").classList.toggle("active");
+       document.getElementById("hamburguer").classList.toggle("active");
+       }
+          </script>
+</body>
+</html>

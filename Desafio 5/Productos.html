@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+</head>
+<body>
+
+    <MAIN>
+        <header>
+            <nav class="navbar">
+               
+           <div class="Hamburguer" id="hamburguer" onclick="abrirMenu()">
+               <img src="IMG/wq.jpg" alt="Logo" class="logo">
+         
+           <span></span>
+           <span></span>
+           <span></span>
+   
+          </div>
+            <ul class="Hamburguer-links" id="menu">
+                <li><a href="index.html"><p>Inicio</p></a></li>
+                <li><a href="Producto.html"><p>Producto</p></a></li>
+               <li><a href="contacto.html"> <p>Contacto</p></a></li>
+        
+            </ul>
+        </nav>
+        
+        </header>
+
+         <h1 id="h1">Veja os nossos produtos de alta qualidade</h1>
+
+         <div class="conteiner">
+            <div class="card3">
+                <img src="IMG/2.jpg" alt="Producto1">
+                <h1>Hambúrguer duplo</h1>
+                <p>Preço</p>
+                <p>270mts</p>
+               
+            </div>
+            <div class="card3">
+                <img src="IMG/images (5).jpeg" alt="Producto2">
+                <h1>Hambúrguer simples</h1>
+                <p>Preço</p>
+                <p>170mts</p>
+                   
+            </div>
+            <div class="card3">
+                <img src="IMG/images (9).jpeg" alt="Producto3">
+                <h1>Pizza</h1>
+                <p>Preço</p>
+                <p>550mts</p>
+            </div>
+            <div class="card3">
+                <img src="IMG/images (10).jpeg" alt="Producto4">
+                <h1>Batata frita</h1>
+                <p>Preço</p>
+                <p>200mts</p>
+
+            </div>
+            <div class="card3">
+                <img src="IMG/images (19).jpeg" alt="Producto5">
+                <h1>Sumo de Laranja</h1>
+                <p>Preço</p>
+                <p>150mts</p>
+            </div>
+            <div class="card3">
+                <img src="IMG/images (23).jpeg" alt="Producto6">
+                <h1>Milkshake de Chocolate</h1>
+                <p>Preço</p>
+                <p>180mts</p>
+         </div>
+
+    </MAIN>
+    <footer>
+        <p>Feito por Rafael Bata</p>
+    </footer>
+
+    <script>
+        function abrirMenu() {   
+       document.getElementById("menu").classList.toggle("active");
+       document.getElementById("hamburguer").classList.toggle("active");
+       }
+          </script>
+</body>
+</html>
